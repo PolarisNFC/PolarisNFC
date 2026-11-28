@@ -73,11 +73,41 @@
     "links": []
   },
   "007": {
-    "name": "Nombre Negocio 007",
+    "name": "Jugos naturales Fenix",
     "bio": "Descripción corta",
     "image": "",
     "direct_url": "",
-    "links": []
+    "links": [],
+    "menu": {
+      "categories": [
+        {
+          "name": "Bebestibles",
+          "items": [
+            {
+              "desc": "Sabores: piña, frutilla, mango, etc",
+              "name": "Jugos naturales",
+              "price": "1990"
+            },
+            {
+              "desc": "Ccu o Coca-Cola",
+              "name": "Bebidas",
+              "price": "2390",
+              "soldout": true
+            },
+            {
+              "desc": "Natural o gasificafa",
+              "name": "Agua",
+              "price": "1490"
+            },
+            {
+              "desc": "Nose",
+              "name": "Prueba",
+              "price": "1990"
+            }
+          ]
+        }
+      ]
+    }
   },
   "008": {
     "name": "Nombre Negocio 008",
@@ -87,11 +117,425 @@
     "links": []
   },
   "009": {
-    "name": "Nombre Negocio 009",
-    "bio": "Descripción corta",
-    "image": "",
+    "name": "Jugos Naturales Fénix",
+    "bio": "Av. Pedro montt N°2830 Local 21, Valparaíso.",
+    "image": "https://plwmvqdztejlfjbjzfjv.supabase.co/storage/v1/object/public/images/009/1795729458985.jpg",
     "direct_url": "",
-    "links": []
+    "links": [
+      {
+        "url": "https://search.google.com/local/writereview?placeid=ChIJv8OuNQDhiZYRvOYRkg9IAxY",
+        "text": "Déjanos tu reseña en Google"
+      }
+    ],
+    "menu": {
+      "categories": [
+        {
+          "name": "Cafetería",
+          "items": [
+            {
+              "desc": "",
+              "name": "Té taza",
+              "price": "1200"
+            },
+            {
+              "desc": "",
+              "name": "Hierbas",
+              "price": "1500"
+            },
+            {
+              "desc": "",
+              "name": "Café, capuccino, mocaccino o chocolate chico",
+              "price": "1500"
+            },
+            {
+              "desc": "",
+              "name": "Café, capuccino, mocaccino o chocolate grande",
+              "price": "2500"
+            },
+            {
+              "desc": "",
+              "name": "Café, capuccino, mocaccino o chocolate taza",
+              "price": "2000"
+            },
+            {
+              "desc": "",
+              "name": "Milo taza",
+              "price": "2000"
+            }
+          ]
+        },
+        {
+          "name": "Desayunos",
+          "items": [
+            {
+              "desc": "",
+              "name": "Huevos revueltos",
+              "price": "3500"
+            },
+            {
+              "desc": "",
+              "name": "Paila de huevos",
+              "price": "3500"
+            },
+            {
+              "desc": "",
+              "name": "Pan con queso",
+              "price": "2500"
+            },
+            {
+              "desc": "",
+              "name": "Pan con palta",
+              "price": "2500"
+            },
+            {
+              "desc": "",
+              "name": "Huevos revueltos con queso",
+              "price": "4000"
+            },
+            {
+              "desc": "",
+              "name": "Huevos pericos con pan",
+              "price": "4000"
+            },
+            {
+              "desc": "",
+              "name": "Huevos pericos con plátano",
+              "price": "5000"
+            }
+          ]
+        },
+        {
+          "name": "Plátano y patacones",
+          "items": [
+            {
+              "desc": "",
+              "name": "Porción plátano maduro",
+              "price": "2000"
+            },
+            {
+              "desc": "",
+              "name": "Porción de patacones",
+              "price": "3000"
+            },
+            {
+              "desc": "",
+              "name": "Patacones con queso",
+              "price": "4000"
+            }
+          ]
+        },
+        {
+          "name": "Sandwiches",
+          "items": [
+            {
+              "desc": "",
+              "name": "Completo",
+              "price": "2500"
+            },
+            {
+              "desc": "",
+              "name": "Italiano",
+              "price": "2000"
+            },
+            {
+              "desc": "",
+              "name": "Completo As",
+              "price": "3500"
+            },
+            {
+              "desc": "",
+              "name": "Completo ave",
+              "price": "3500"
+            },
+            {
+              "desc": "",
+              "name": "Vegetariano primavera",
+              "price": "2000"
+            },
+            {
+              "desc": "",
+              "name": "Hamburguesa italiana",
+              "price": "6000"
+            },
+            {
+              "desc": "",
+              "name": "Hamburguesa colombiana",
+              "price": "7500"
+            },
+            {
+              "desc": "",
+              "name": "Churrasco",
+              "price": "5500"
+            },
+            {
+              "desc": "",
+              "name": "Barros Luco",
+              "price": "5000"
+            }
+          ]
+        },
+        {
+          "name": "Jugos",
+          "items": [
+            {
+              "desc": "Con agua $2.000 · Con leche $2.500",
+              "name": "Melón",
+              "price": "2000"
+            },
+            {
+              "desc": "Con agua $2.000 · Con leche $2.500",
+              "name": "Sandía",
+              "price": "2000"
+            },
+            {
+              "desc": "Con agua $2.000 · Con leche $2.500",
+              "name": "Kiwi",
+              "price": "2000"
+            },
+            {
+              "desc": "Con agua $2.000 · Con leche $2.500",
+              "name": "Naranja",
+              "price": "2000"
+            },
+            {
+              "desc": "Con agua $2.000 · Con leche $2.500",
+              "name": "Zanahoria",
+              "price": "2000"
+            },
+            {
+              "desc": "Con agua $2.500 · Con leche $3.000",
+              "name": "Betarraga",
+              "price": "2500"
+            },
+            {
+              "desc": "Con agua $3.000 · Con leche $3.500",
+              "name": "Papaya",
+              "price": "3000"
+            },
+            {
+              "desc": "Con agua $3.000 · Con leche $3.500",
+              "name": "Mango",
+              "price": "3000"
+            },
+            {
+              "desc": "Con agua $3.000 · Con leche $3.500",
+              "name": "Mora",
+              "price": "3000"
+            },
+            {
+              "desc": "Con agua $3.000 · Con leche $3.500",
+              "name": "Guayaba",
+              "price": "3000"
+            },
+            {
+              "desc": "Con agua $3.000 · Con leche $3.500",
+              "name": "Guanábana",
+              "price": "3000"
+            },
+            {
+              "desc": "Con agua $3.000 · Con leche $3.500",
+              "name": "Tamarindo",
+              "price": "3000"
+            },
+            {
+              "desc": "Con agua $3.000 · Con leche $3.500",
+              "name": "Tomate de árbol",
+              "price": "3000"
+            },
+            {
+              "desc": "Con agua $3.000 · Con leche $3.500",
+              "name": "Maracuyá",
+              "price": "3000"
+            },
+            {
+              "desc": "Con agua $3.000 · Con leche $3.500",
+              "name": "Lulo",
+              "price": "3000"
+            },
+            {
+              "desc": "Con agua $3.000 · Con leche $3.500",
+              "name": "Plátano",
+              "price": "3000"
+            },
+            {
+              "desc": "Con agua $3.000 · Con leche $3.500",
+              "name": "Limonada",
+              "price": "3000"
+            },
+            {
+              "desc": "Con agua $3.000 · Con leche $3.500",
+              "name": "Limonada jengibre",
+              "price": "3000"
+            },
+            {
+              "desc": "Con agua $3.000 · Con leche $3.500",
+              "name": "Piña jengibre",
+              "price": "3000"
+            },
+            {
+              "desc": "Con agua $3.000 · Con leche $3.500",
+              "name": "Guanábana frutilla",
+              "price": "3000"
+            },
+            {
+              "desc": "Con agua $3.000 · Con leche $3.500",
+              "name": "Lulo kiwi",
+              "price": "3000"
+            },
+            {
+              "desc": "Con agua $3.000 · Con leche $3.500",
+              "name": "Guayaba mora",
+              "price": "3000"
+            },
+            {
+              "desc": "Con agua $3.000 · Con leche $3.500",
+              "name": "Plátano mango",
+              "price": "3000"
+            },
+            {
+              "desc": "Con agua $3.000 · Con leche $3.500",
+              "name": "Frambuesa arándano",
+              "price": "3000"
+            },
+            {
+              "desc": "Con agua $3.000 · Con leche $3.500",
+              "name": "Maracuyá mango",
+              "price": "3000"
+            },
+            {
+              "desc": "Con agua $3.000 · Con leche $3.500",
+              "name": "2 frutas a elección",
+              "price": "3000"
+            },
+            {
+              "desc": "Con agua $3.500 · Con leche $4.000",
+              "name": "3 frutas a elección",
+              "price": "3500"
+            },
+            {
+              "desc": "Consulte por otros sabores y combinaciones",
+              "name": "Otros sabores y combinaciones",
+              "price": "A consultar"
+            }
+          ]
+        },
+        {
+          "name": "Almuerzos",
+          "items": [
+            {
+              "desc": "Incluye ensalada, sopa y plato de fondo. Consulte por el menú del día",
+              "name": "Menú del día",
+              "price": "Desde $7.500"
+            }
+          ]
+        },
+        {
+          "name": "Otros",
+          "items": [
+            {
+              "desc": "",
+              "name": "Porción de ensalada",
+              "price": "2000"
+            },
+            {
+              "desc": "",
+              "name": "Consomé para llevar",
+              "price": "1200"
+            },
+            {
+              "desc": "",
+              "name": "Consomé para servir",
+              "price": "2000"
+            },
+            {
+              "desc": "",
+              "name": "Sopas para llevar",
+              "price": "4000"
+            },
+            {
+              "desc": "",
+              "name": "Sopas para servir",
+              "price": "4500"
+            },
+            {
+              "desc": "",
+              "name": "Porción de arroz",
+              "price": "2000"
+            },
+            {
+              "desc": "",
+              "name": "Arroz con huevo",
+              "price": "3500"
+            },
+            {
+              "desc": "",
+              "name": "Salchipapas pequeño",
+              "price": "3500"
+            },
+            {
+              "desc": "",
+              "name": "Salchipapas grande",
+              "price": "6000"
+            },
+            {
+              "desc": "",
+              "name": "Perros caliente",
+              "price": "3500"
+            },
+            {
+              "desc": "",
+              "name": "Papapleto",
+              "price": "2000"
+            },
+            {
+              "desc": "",
+              "name": "Picada pequeña",
+              "price": "10000"
+            },
+            {
+              "desc": "",
+              "name": "Picada grande",
+              "price": "17000"
+            },
+            {
+              "desc": "",
+              "name": "Chorrillanas personal",
+              "price": "7500"
+            },
+            {
+              "desc": "",
+              "name": "Chorrillanas grande",
+              "price": "14500"
+            },
+            {
+              "desc": "Carnes y mariscos",
+              "name": "Tabla mar y tierra",
+              "price": "18000"
+            },
+            {
+              "desc": "Frito, patacones y pollo",
+              "name": "Picapollo",
+              "price": "11500"
+            },
+            {
+              "desc": "",
+              "name": "Costillitas fritas y patacones",
+              "price": "10500"
+            }
+          ]
+        },
+        {
+          "name": "Helados",
+          "items": [
+            {
+              "desc": "Simples, dobles y vasos. Consulte por helados soft",
+              "name": "Helados soft",
+              "price": "A consultar"
+            }
+          ]
+        }
+      ]
+    }
   },
   "010": {
     "name": "Nombre Negocio 010",
